@@ -1,0 +1,14 @@
+{
+  "name": "slidev-theme-cloudflare",
+  "version": "0.1.0",
+  "description": "A Slidev theme inspired by Cloudflare Workers",
+  "keywords": [
+    "slidev-theme",
+    "slidev",
+    "cloudflare"
+  ],
+  "engines": {
+    "node": ">=14.0.0",
+    "slidev": ">=0.47.0"
+  }
+}

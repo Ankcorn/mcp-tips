@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --slidev-theme-primary: #FF500A;
+  --slidev-theme-secondary: #FFFBF5;
+  --slidev-theme-accent: #FF6B00;
+  --slidev-theme-background: #FFFBF5;
+}
+
+html, body {
+  background: #FFFBF5;
+  color: #521000;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  width: 100%;
+  height: 100%;
+}
+
+#slide-container,
+#slide-content,
+.slidev-page {
+  background: #FFFBF5 !important;
+  width: 100%;
+  height: 100%;
+}
+
+.slidev-layout {
+  background: #FFFBF5 !important;
+  background-image: radial-gradient(circle, #E9D1BB 0.75px, transparent 0.75px) !important;
+  background-size: 12px 12px !important;
+  background-position: 0 0 !important;
+  position: relative;
+  width: 100% !important;
+  height: 100% !important;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #521000;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 1.75rem;
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  line-height: 1.3;
+  margin-bottom: 0.75rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+}
+
+h5 {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+}
+
+li {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 0.35rem;
+}
+
+a {
+  color: #FF500A;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+code {
+  background: #FFF8F0;
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  font-size: 0.9em;
+  color: #521000;
+}
+
+pre {
+  background: #FFF8F0 !important;
+  border: 1px solid #EBD5C1;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.slidev-code {
+  background: #FFF8F0 !important;
+}
+
+.cloudflare-orange {
+  background: linear-gradient(135deg, #FF500A 0%, #FF6B00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+}
+
+.cf-button {
+  background: #FF500A;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 500;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.cf-button:hover {
+  background: transparent;
+  border: 1px dashed #FF500A;
+  color: #FF500A;
+}
+
+.cf-card {
+  background: #FFF8F0;
+  border: 1px solid #EBD5C1;
+  border-radius: 8px;
+  padding: 1.5rem;
+  position: relative;
+}
+
+.cf-logo {
+  fill: #FF500A;
+}

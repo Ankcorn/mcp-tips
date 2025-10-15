@@ -1,0 +1,213 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --slidev-theme-primary: #FF500A;
+  --slidev-theme-secondary: #FFFBF5;
+  --slidev-theme-accent: #FF6B00;
+  --slidev-theme-bg: #FFFBF5;
+  --slidev-theme-bg-secondary: #FFF8F0;
+  --slidev-theme-text: #521000;
+  --slidev-theme-text-secondary: #8B4513;
+  --slidev-theme-border: #EBD5C1;
+  --slidev-theme-code-bg: #FFF8F0;
+}
+
+body {
+  background: var(--slidev-theme-bg);
+  color: var(--slidev-theme-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+.slidev-layout {
+  background: var(--slidev-theme-bg);
+  background-image: 
+    radial-gradient(circle, #E9D1BB 0.75px, transparent 0.75px);
+  background-size: 12px 12px;
+  background-position: 0 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--slidev-theme-text);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 2rem;
+}
+
+h2 {
+  font-size: 2.5rem;
+  line-height: 1.3;
+  margin-bottom: 1.5rem;
+}
+
+a {
+  color: var(--slidev-theme-primary);
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+code {
+  background: var(--slidev-theme-code-bg);
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  font-size: 0.8em;
+}
+
+pre {
+  background: var(--slidev-theme-code-bg) !important;
+  border: 1px solid var(--slidev-theme-border);
+  border-radius: 8px;
+  padding: 0.875rem !important;
+  font-size: 0.8rem !important;
+  line-height: 1.4 !important;
+}
+
+.slidev-code {
+  background: var(--slidev-theme-code-bg) !important;
+}
+
+pre code {
+  font-size: 0.8rem !important;
+  line-height: 1.4 !important;
+}
+
+.cloudflare-orange {
+  background: linear-gradient(135deg, #FF500A 0%, #FF6B00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.cf-button {
+  background: var(--slidev-theme-primary);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 500;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+}
+
+.cf-button:hover {
+  background: transparent;
+  border: 1px dashed var(--slidev-theme-primary);
+  color: var(--slidev-theme-primary);
+}
+
+.cf-card {
+  background: var(--slidev-theme-bg-secondary);
+  border: 1px solid var(--slidev-theme-border);
+  border-radius: 8px;
+  padding: 0.875rem 1rem;
+  position: relative;
+}
+
+.cf-card h3 {
+  font-size: 1.125rem;
+  margin-bottom: 0.5rem;
+}
+
+.cf-card p {
+  font-size: 0.875rem;
+  margin-bottom: 0.25rem;
+  line-height: 1.4;
+}
+
+.cf-card ul {
+  margin-top: 0.5rem;
+}
+
+.cf-card li {
+  font-size: 0.875rem;
+  margin-bottom: 0.25rem;
+  line-height: 1.4;
+}
+
+.cf-card::before,
+.cf-card::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: var(--slidev-theme-bg);
+  border: 1px solid var(--slidev-theme-border);
+  border-radius: 3px;
+}
+
+.cf-card::before {
+  top: -7px;
+  left: -7px;
+}
+
+.cf-card::after {
+  top: -7px;
+  right: -7px;
+}
+
+.cf-logo {
+  fill: var(--slidev-theme-primary);
+}
+
+.info-box {
+  border-radius: 0.125rem;
+  border: 1px dashed;
+  padding: 1rem;
+}
+
+.info-box-blue {
+  background-color: rgba(10, 149, 255, 0.05);
+  border-color: rgb(10, 149, 255);
+}
+
+.info-box-orange {
+  background-color: rgba(255, 80, 10, 0.05);
+  border-color: rgb(255, 80, 10);
+}
+
+.info-box-purple {
+  background-color: rgba(107, 70, 193, 0.05);
+  border-color: rgb(107, 70, 193);
+}
+
+.info-box-green {
+  background-color: rgba(16, 185, 129, 0.05);
+  border-color: rgb(16, 185, 129);
+}
+
+/* Cover layout overrides */
+.cover .hero-content h1,
+.cover .hero-content h2,
+.cover .hero-content h3,
+.cover .hero-content h4,
+.cover .hero-content h5,
+.cover .hero-content h6,
+.cover .hero-content p,
+.cover .hero-content div {
+  color: var(--slidev-theme-secondary) !important;
+}
+
+.cover .cf-logo {
+  color: var(--slidev-theme-secondary) !important;
+  fill: var(--slidev-theme-secondary) !important;
+}
+
+.cover .cf-button {
+  background: var(--slidev-theme-secondary) !important;
+  color: var(--slidev-theme-primary) !important;
+  border: 1px solid var(--slidev-theme-secondary) !important;
+}
+
+.cover .cf-button:hover {
+  background: transparent !important;
+  border: 1px dashed var(--slidev-theme-secondary) !important;
+  color: var(--slidev-theme-secondary) !important;
+}
