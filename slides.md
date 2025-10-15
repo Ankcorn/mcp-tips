@@ -319,11 +319,7 @@ Run your MCP servers at the edge, close to your users
 
 <div v-click class="mt-6">
 
-```bash
-npm create cloudflare@latest my-mcp-server
-cd my-mcp-server
-npm run deploy
-```
+**Learn more:** [developers.cloudflare.com/agents/guides/remote-mcp-server](https://developers.cloudflare.com/agents/guides/remote-mcp-server/)
 
 </div>
 
@@ -411,6 +407,7 @@ layout: cover
 - MCP Documentation: [modelcontextprotocol.io](https://modelcontextprotocol.io)
 - Cloudflare Workers: [workers.cloudflare.com](https://workers.cloudflare.com)
 - MCP Tips: [mcp-tips.thomasankcorn.workers.dev](https://mcp-tips.thomasankcorn.workers.dev/)
+- GitHub: [github.com/Ankcorn/mcp-tips](https://github.com/Ankcorn/mcp-tips)
 - Connect with me: tankcorn@cloudflare.com
 
 </div>
